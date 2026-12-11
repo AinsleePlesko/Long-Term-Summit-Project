@@ -1,0 +1,357 @@
+policy,timestamp,username,successful,result,wait_seconds
+baseline,0,teacher,False,incorrect username or password,0
+baseline,0,student,True,login successful,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,True,login successful,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,True,login successful,0
+increasing-delay,0,student,False,incorrect username or password,0
+increasing-delay,1,student,False,incorrect username or password,1
+increasing-delay,3,student,True,login successful,2
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,True,login successful,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,True,login successful,0
+increasing-delay,0,student,False,incorrect username or password,0
+increasing-delay,1,student,False,incorrect username or password,1
+increasing-delay,3,student,True,login successful,2
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,True,login successful,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,True,login successful,0
+increasing-delay,0,student,False,incorrect username or password,0
+increasing-delay,1,student,False,incorrect username or password,1
+increasing-delay,3,student,True,login successful,2
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,True,login successful,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,True,login successful,0
+increasing-delay,0,student,False,incorrect username or password,0
+increasing-delay,1,student,False,incorrect username or password,1
+increasing-delay,3,student,True,login successful,2
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,True,login successful,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,True,login successful,0
+increasing-delay,0,student,False,incorrect username or password,0
+increasing-delay,1,student,False,incorrect username or password,1
+increasing-delay,3,student,True,login successful,2
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,True,login successful,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,True,login successful,0
+increasing-delay,0,student,False,incorrect username or password,0
+increasing-delay,1,student,False,incorrect username or password,1
+increasing-delay,3,student,True,login successful,2
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,True,login successful,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,True,login successful,0
+increasing-delay,0,student,False,incorrect username or password,0
+increasing-delay,1,student,False,incorrect username or password,1
+increasing-delay,3,student,True,login successful,2
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,True,login successful,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,True,login successful,0
+increasing-delay,0,student,False,incorrect username or password,0
+increasing-delay,1,student,False,incorrect username or password,1
+increasing-delay,3,student,True,login successful,2
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,True,login successful,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,True,login successful,0
+increasing-delay,0,student,False,incorrect username or password,0
+increasing-delay,1,student,False,incorrect username or password,1
+increasing-delay,3,student,True,login successful,2
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,True,login successful,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,True,login successful,0
+increasing-delay,0,student,False,incorrect username or password,0
+increasing-delay,1,student,False,incorrect username or password,1
+increasing-delay,3,student,True,login successful,2
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,True,login successful,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,True,login successful,0
+increasing-delay,0,student,False,incorrect username or password,0
+increasing-delay,1,student,False,incorrect username or password,1
+increasing-delay,3,student,True,login successful,2
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,True,login successful,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,True,login successful,0
+increasing-delay,0,student,False,incorrect username or password,0
+increasing-delay,1,student,False,incorrect username or password,1
+increasing-delay,3,student,True,login successful,2
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,True,login successful,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,True,login successful,0
+increasing-delay,0,student,False,incorrect username or password,0
+increasing-delay,1,student,False,incorrect username or password,1
+increasing-delay,3,student,True,login successful,2
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,True,login successful,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,True,login successful,0
+increasing-delay,0,student,False,incorrect username or password,0
+increasing-delay,1,student,False,incorrect username or password,1
+increasing-delay,3,student,True,login successful,2
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,True,login successful,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,True,login successful,0
+increasing-delay,0,student,False,incorrect username or password,0
+increasing-delay,1,student,False,incorrect username or password,1
+increasing-delay,3,student,True,login successful,2
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,True,login successful,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,True,login successful,0
+increasing-delay,0,student,False,incorrect username or password,0
+increasing-delay,1,student,False,incorrect username or password,1
+increasing-delay,3,student,True,login successful,2
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,True,login successful,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,True,login successful,0
+increasing-delay,0,student,False,incorrect username or password,0
+increasing-delay,1,student,False,incorrect username or password,1
+increasing-delay,3,student,True,login successful,2
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,True,login successful,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,True,login successful,0
+increasing-delay,0,student,False,incorrect username or password,0
+increasing-delay,1,student,False,incorrect username or password,1
+increasing-delay,3,student,True,login successful,2
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,True,login successful,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,True,login successful,0
+increasing-delay,0,student,False,incorrect username or password,0
+increasing-delay,1,student,False,incorrect username or password,1
+increasing-delay,3,student,True,login successful,2
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,True,login successful,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,True,login successful,0
+increasing-delay,0,student,False,incorrect username or password,0
+increasing-delay,1,student,False,incorrect username or password,1
+increasing-delay,3,student,True,login successful,2
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,True,login successful,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,True,login successful,0
+increasing-delay,0,student,False,incorrect username or password,0
+increasing-delay,1,student,False,incorrect username or password,1
+increasing-delay,3,student,True,login successful,2
+baseline,0,student,True,login successful,0
+fixed-window,0,student,True,login successful,0
+increasing-delay,0,student,True,login successful,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,True,login successful,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,too many attempts; try again later,0
+fixed-window,0,student,False,too many attempts; try again later,0
+increasing-delay,0,student,False,incorrect username or password,0
+increasing-delay,1,student,False,incorrect username or password,1
+increasing-delay,3,student,False,incorrect username or password,2
+increasing-delay,7,student,False,incorrect username or password,4
+increasing-delay,15,student,True,login successful,8
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,too many attempts; try again later,0
+fixed-window,0,student,False,too many attempts; try again later,0
+increasing-delay,0,student,False,incorrect username or password,0
+increasing-delay,1,student,False,incorrect username or password,1
+increasing-delay,3,student,False,incorrect username or password,2
+increasing-delay,7,student,False,incorrect username or password,4
+increasing-delay,15,student,False,incorrect username or password,8
+baseline,0,student,True,login successful,0
+fixed-window,0,student,True,login successful,0
+increasing-delay,0,student,True,login successful,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,True,login successful,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,too many attempts; try again later,0
+fixed-window,0,student,False,too many attempts; try again later,0
+increasing-delay,0,student,False,incorrect username or password,0
+increasing-delay,1,student,False,incorrect username or password,1
+increasing-delay,3,student,False,incorrect username or password,2
+increasing-delay,7,student,False,incorrect username or password,4
+increasing-delay,15,student,True,login successful,8
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,too many attempts; try again later,0
+fixed-window,0,student,False,too many attempts; try again later,0
+increasing-delay,0,student,False,incorrect username or password,0
+increasing-delay,1,student,False,incorrect username or password,1
+increasing-delay,3,student,False,incorrect username or password,2
+increasing-delay,7,student,False,incorrect username or password,4
+increasing-delay,15,student,False,incorrect username or password,8
+baseline,0,student,True,login successful,0
+fixed-window,0,student,True,login successful,0
+increasing-delay,0,student,True,login successful,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,True,login successful,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,too many attempts; try again later,0
+fixed-window,0,student,False,too many attempts; try again later,0
+increasing-delay,0,student,False,incorrect username or password,0
+increasing-delay,1,student,False,incorrect username or password,1
+increasing-delay,3,student,False,incorrect username or password,2
+increasing-delay,7,student,False,incorrect username or password,4
+increasing-delay,15,student,True,login successful,8
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,too many attempts; try again later,0
+fixed-window,0,student,False,too many attempts; try again later,0
+increasing-delay,0,student,False,incorrect username or password,0
+increasing-delay,1,student,False,incorrect username or password,1
+increasing-delay,3,student,False,incorrect username or password,2
+increasing-delay,7,student,False,incorrect username or password,4
+increasing-delay,15,student,False,incorrect username or password,8
+baseline,0,student,True,login successful,0
+fixed-window,0,student,True,login successful,0
+increasing-delay,0,student,True,login successful,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,True,login successful,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,too many attempts; try again later,0
+fixed-window,0,student,False,too many attempts; try again later,0
+increasing-delay,0,student,False,incorrect username or password,0
+increasing-delay,1,student,False,incorrect username or password,1
+increasing-delay,3,student,False,incorrect username or password,2
+increasing-delay,7,student,False,incorrect username or password,4
+increasing-delay,15,student,True,login successful,8
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,too many attempts; try again later,0
+fixed-window,0,student,False,too many attempts; try again later,0
+increasing-delay,0,student,False,incorrect username or password,0
+increasing-delay,1,student,False,incorrect username or password,1
+increasing-delay,3,student,False,incorrect username or password,2
+increasing-delay,7,student,False,incorrect username or password,4
+increasing-delay,15,student,False,incorrect username or password,8
+baseline,0,student,True,login successful,0
+fixed-window,0,student,True,login successful,0
+increasing-delay,0,student,True,login successful,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,True,login successful,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,too many attempts; try again later,0
+fixed-window,0,student,False,too many attempts; try again later,0
+increasing-delay,0,student,False,incorrect username or password,0
+increasing-delay,1,student,False,incorrect username or password,1
+increasing-delay,3,student,False,incorrect username or password,2
+increasing-delay,7,student,False,incorrect username or password,4
+increasing-delay,15,student,True,login successful,8
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+baseline,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,incorrect username or password,0
+fixed-window,0,student,False,too many attempts; try again later,0
+fixed-window,0,student,False,too many attempts; try again later,0
+increasing-delay,0,student,False,incorrect username or password,0
+increasing-delay,1,student,False,incorrect username or password,1
+increasing-delay,3,student,False,incorrect username or password,2
+increasing-delay,7,student,False,incorrect username or password,4
+increasing-delay,15,student,False,incorrect username or password,8
